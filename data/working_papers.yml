@@ -82,7 +82,7 @@ groups:
     papers:
       - title: "Grid-Cells, Terrorism, and Multinational Corporations"
         coauthors: "in collaboration with Leandro Nardi."
-        status: "Submitted to Strategic Management Journal."
+        status: "Working paper."
         description: "We map terrorist attacks and multinational subsidiaries onto a worldwide grid of one-degree cells observed every year for almost three decades. Using panel models with spatial corrections, we examine how attacks inside a cell and in its surroundings relate to where multinational corporations locate."
         image: wp-terrorism-gtd-map.png
         image_alt: "World map of one-degree grid cells shaded by the fraction of years from 1993 to 2020 with at least one terrorist attack, above a bar chart of the yearly number of attacks"
